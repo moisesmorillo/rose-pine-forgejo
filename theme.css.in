@@ -1,0 +1,139 @@
+@import "./theme-forgejo-$scheme.css";
+
+:root {
+  color-scheme: $scheme;
+  --is-dark-theme: $dark;
+  --thin-lightness: $thin;
+  --thin-lightness-highlight: $thin;
+  --regular-chroma: 0.12;
+  --bg-lightness: $bg;
+  --bg-chroma: 0.04;
+  --hue-red: 360deg;
+  --hue-green: 220deg;
+  --hue-blue: 205deg;
+  --hue-purple: 310deg;
+  --hue-violet: 300deg;
+  --hue-orange: 75deg;
+  --color-thin-red-highlight: $fg_love;
+  --color-danger-bg: color-mix(in srgb, $love 16%, $base);
+  --color-primary: $fg_iris;
+  --color-primary-contrast: $base;
+  --color-primary-hover: color-mix(in srgb, $fg_iris 85%, $text);
+  --color-primary-active: color-mix(in srgb, $fg_iris 70%, $text);
+  --color-secondary: $secondary;
+  --color-secondary-hover: color-mix(in srgb, $rose 20%, $highlight_med);
+  --color-secondary-active: color-mix(in srgb, $rose 30%, $highlight_med);
+  --color-accent: $fg_iris;
+  --color-small-accent: $fg_rose;
+  --color-white: $paper;
+  --color-pure-black: $ink;
+  --color-gold: $gold;
+$scales
+
+  --color-body: $base;
+  --color-box-header: $overlay;
+  --color-box-body: $surface;
+  --color-box-body-highlight: $highlight_low;
+  --color-text-dark: $text;
+  --color-text: $text;
+  --color-text-light: color-mix(in srgb, $text 80%, $subtle);
+  --color-text-light-1: color-mix(in srgb, $text 65%, $subtle);
+  --color-text-light-2: color-mix(in srgb, $text 50%, $subtle);
+  --color-text-light-3: $fg_subtle;
+  --color-footer: $base;
+  --color-timeline: $highlight_med;
+  --color-input-text: $text;
+  --color-input-background: $surface;
+  --color-input-toggle-background: $highlight_high;
+  --color-input-border: $highlight_high;
+  --color-input-border-hover: $muted;
+  --color-header-wrapper: $surface;
+  --color-header-wrapper-transparent: color-mix(in srgb, $surface 0%, transparent);
+  --color-light: color-mix(in srgb, $text 5%, transparent);
+  --color-light-mimic-enabled: var(--color-light);
+  --color-light-border: $highlight_med;
+  --color-hover: $highlight_low;
+  --color-active: $highlight_med;
+  --color-menu: $overlay;
+  --color-card: $surface;
+  --fancy-card-bg: $overlay;
+  --fancy-card-border: $highlight_med;
+  --color-markup-table-row: $highlight_low;
+  --color-markup-code-block: $base;
+  --color-markup-code-inline: $overlay;
+  --color-button: $overlay;
+  --color-code-bg: $surface;
+  --color-shadow: color-mix(in srgb, $ink 35%, transparent);
+  --color-secondary-bg: $surface;
+  --color-text-focus: $text;
+  --color-expand-button: $highlight_med;
+  --color-placeholder-text: $fg_subtle;
+  --color-editor-line-highlight: $highlight_low;
+  --color-project-board-bg: $base;
+  --color-project-board-dark-label: $fg_subtle;
+  --color-caret: $text;
+  --color-reaction-bg: $overlay;
+  --color-reaction-active-bg: var(--color-primary-alpha-30);
+  --color-reaction-hover-bg: var(--color-primary-alpha-20);
+  --color-tooltip-text: $base;
+  --color-tooltip-bg: $text;
+  --color-nav-bg: $surface;
+  --color-nav-hover-bg: $highlight_med;
+  --color-secondary-nav-bg: $base;
+  --color-label-text: $text;
+  --color-label-bg: $overlay;
+  --color-label-hover-bg: $highlight_med;
+  --color-label-active-bg: $highlight_high;
+  --color-label-bg-alt: $highlight_low;
+  --color-highlight-fg: $text;
+  --color-highlight-bg: color-mix(in srgb, $gold 24%, $base);
+  --color-overlay-backdrop: color-mix(in srgb, $ink 70%, transparent);
+  --color-selection-bg: $fg_iris;
+  --color-selection-fg: $base;
+  --checkerboard-color-1: $highlight_low;
+  --checkerboard-color-2: $highlight_med;
+  --color-indicator-offline: $muted;
+  --color-indicator-offline-20: color-mix(in srgb, $muted 20%, transparent);
+  --color-indicator-idle: $pine;
+  --color-indicator-idle-20: color-mix(in srgb, $pine 20%, transparent);
+  --color-indicator-active: $foam;
+  --color-indicator-active-20: color-mix(in srgb, $foam 20%, transparent);
+
+  --color-console-fg: $text;
+  --color-console-fg-subtle: $fg_subtle;
+  --color-console-bg: $base;
+  --color-console-border: $highlight_med;
+  --color-console-hover-bg: $highlight_low;
+  --color-console-active-bg: $highlight_med;
+  --color-console-menu-bg: $overlay;
+  --color-console-menu-border: $highlight_high;
+  --color-diff-removed-word-bg: color-mix(in srgb, $love 30%, $base);
+  --color-diff-added-word-bg: color-mix(in srgb, $pine 30%, $base);
+  --color-diff-removed-row-bg: color-mix(in srgb, $love 10%, $base);
+  --color-diff-moved-row-bg: color-mix(in srgb, $gold 10%, $base);
+  --color-diff-added-row-bg: color-mix(in srgb, $pine 10%, $base);
+  --color-diff-removed-row-border: $love;
+  --color-diff-moved-row-border: $gold;
+  --color-diff-added-row-border: $pine;
+  --color-diff-inactive: $highlight_low;
+  --color-error-bg-active: color-mix(in srgb, $love 24%, $base);
+  --color-error-bg-hover: color-mix(in srgb, $love 19%, $base);
+}
+
+.chroma .c, .chroma .c1, .chroma .ch, .chroma .cm, .chroma .cs,
+.chroma .go, .chroma .w { color: $fg_subtle; }
+.chroma .k, .chroma .kd, .chroma .kn, .chroma .kp, .chroma .kr,
+.chroma .ow, .chroma .cp, .chroma .nt, .chroma .gu { color: $fg_iris; }
+.chroma .gr, .chroma .gt, .chroma .ne, .chroma .err, .chroma .se,
+.chroma .sr, .chroma .ss { color: $fg_love; }
+.chroma .gd { color: $text; background-color: var(--color-diff-removed-row-bg); }
+.chroma .gi { color: $text; background-color: var(--color-diff-added-row-bg); }
+.chroma .s, .chroma .s1, .chroma .s2, .chroma .sa, .chroma .sb, .chroma .sc,
+.chroma .sd, .chroma .sh, .chroma .sx, .chroma .cpf, .chroma .dl { color: $fg_gold; }
+.chroma .nf, .chroma .na, .chroma .nb, .chroma .ni, .chroma .gh,
+.chroma .bp, .chroma .nd, .chroma .nl, .chroma .si { color: $fg_rose; }
+.chroma .kt, .chroma .nc, .chroma .o, .chroma .ge { color: $fg_pine; }
+.chroma .m, .chroma .mb, .chroma .mf, .chroma .mh, .chroma .mi, .chroma .mo,
+.chroma .il, .chroma .kc, .chroma .no, .chroma .vc, .chroma .vg, .chroma .vi { color: $fg_foam; }
+.chroma, .chroma .n, .chroma .nn, .chroma .nv, .chroma .nx, .chroma .p,
+.chroma .gp, .chroma .gs { color: $text; }

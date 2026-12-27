@@ -1,0 +1,2 @@
+@import "./theme-rose-pine-dawn.css" (prefers-color-scheme: light);
+@import "./theme-rose-pine.css" (prefers-color-scheme: dark);
