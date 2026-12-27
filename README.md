@@ -44,7 +44,17 @@ Tested with Forgejo 17.0.5. This package does not include the Forgejo stylesheet
 
 ## Gallery
 
-Screenshots are welcome. Open a pull request.
+### Rosé Pine
+
+<img width="720" alt="Rosé Pine with Forgejo" src="assets/rose-pine.png" />
+
+### Rosé Pine Moon
+
+<img width="720" alt="Rosé Pine Moon with Forgejo" src="assets/rose-pine-moon.png" />
+
+### Rosé Pine Dawn
+
+<img width="720" alt="Rosé Pine Dawn with Forgejo" src="assets/rose-pine-dawn.png" />
 
 ## Thanks to
 
